@@ -1,3 +1,15 @@
+## Video de Demostración
+
+Enlace al video:
+
+https://drive.google.com/file/d/1x1WJCY0Ahkx6MUgizlX25J86QH3VAGCf/view?usp=sharing
+
+## Documentación Técnica
+
+Enlace al documento:
+
+https://drive.google.com/file/d/1Ip4rPNUH7FWutctYjXtwEr0zrc46zSbG/view?usp=sharing
+
 # AWS Serverless Image Processing - Fan-Out & Fan-In
 
 ## Descripción
@@ -46,18 +58,6 @@ Una vez finalizan los procesos paralelos, la función Finalizer consolida los re
   }
 }
 ```
-
-## Video de Demostración
-
-Enlace al video:
-
-https://drive.google.com/file/d/1x1WJCY0Ahkx6MUgizlX25J86QH3VAGCf/view?usp=sharing
-
-## Documentación Técnica
-
-Enlace al documento:
-
-https://drive.google.com/file/d/1Ip4rPNUH7FWutctYjXtwEr0zrc46zSbG/view?usp=sharing
 
 ## Autor
 
